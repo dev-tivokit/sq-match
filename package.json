@@ -1,0 +1,29 @@
+{
+  "name": "sq-match",
+  "version": "1.0.0",
+  "description": "Match an incoming vendor security questionnaire against your own answer library. Zero dependencies.",
+  "type": "module",
+  "bin": {
+    "sq-match": "./sq-match.mjs"
+  },
+  "files": [
+    "sq-match.mjs",
+    "examples"
+  ],
+  "scripts": {
+    "sample": "node sq-match.mjs --questions examples/questionnaire.sample.csv --library examples/answer-library.sample.csv --out triage.sample.csv"
+  },
+  "keywords": [
+    "security-questionnaire",
+    "vendor-security-review",
+    "soc2",
+    "iso27001",
+    "sig-lite",
+    "caiq",
+    "compliance"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
