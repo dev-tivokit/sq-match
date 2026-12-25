@@ -1,0 +1,11 @@
+QID,Question
+CC6.1,Do you encrypt customer data at rest?
+CC6.1,Is all customer data encrypted in transit?
+CC6.1,Is multi-factor authentication enforced for all administrative access?
+CC1.2,Do you maintain a formal information security policy reviewed annually?
+CC7.4,What is your breach notification timeframe?
+CC9.1,Do you carry cyber liability insurance?
+A.5.34,Is customer data used to train AI models?
+CC6.1,Do you encrypt customer data at rest?
+CC6.6,Do you run annual penetration tests?
+CC8.1,How do you manage changes to production?
